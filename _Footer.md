@@ -1,0 +1,1 @@
+**Bornomala (বর্ণমালা)** • [Ruposhi Open Labs](https://github.com/RuposhiOpenLabs) • Developer: [Ryan Shelby](https://github.com/MdSagorMunshi/) ([ryn@disr.it](mailto:ryn@disr.it)) • [Microsoft Store](https://apps.microsoft.com/detail/9mvfpwg3sjfd) • Licensed under **GNU GPL-3.0-or-later**
